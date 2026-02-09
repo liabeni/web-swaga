@@ -1,0 +1,122 @@
+.section {
+  margin-top: 20px;
+}
+
+.inner {
+  background: rgba(255, 255, 255, 0.35);
+  border-radius: 32px;
+  padding: 48px;
+}
+
+.title {
+  text-align: center;
+  font-size: 28px;
+  margin: 0 0 28px;
+}
+
+.layout {
+  position: relative;
+  min-height: 360px;
+}
+
+.path {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.path path {
+  fill: none;
+  stroke: rgba(26, 27, 34, 0.35);
+  stroke-width: 2.2;
+  stroke-dasharray: 6 7;
+  stroke-linecap: round;
+}
+
+.card {
+  position: absolute;
+  width: 280px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(26, 27, 34, 0.1);
+  border-radius: 20px;
+  padding: 16px 16px 18px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+  z-index: 1;
+}
+
+.cardTitle {
+  font-size: 15px;
+  margin: 0 0 8px;
+}
+
+.cardText {
+  margin: 0;
+  font-size: 13px;
+  color: #6b6f85;
+  line-height: 1.35;
+}
+
+/* позиции карточек */
+.card_a {
+  left: -10px;
+  top: -30px;
+}
+.card_b {
+  left: 460px;
+  top: 30px;
+}
+.card_c {
+  left: 80px;
+  top: 190px;
+}
+.card_d {
+  right: -20px;
+  top: 150px;
+}
+
+@media (max-width: 1024px) {
+  .inner {
+    padding: 32px;
+  }
+  .layout {
+    min-height: 440px;
+  }
+  .card {
+    width: 260px;
+  }
+  .card_a {
+    left: 0;
+    top: 80px;
+  }
+  .card_b {
+    right: 0;
+    left: auto;
+    top: 20px;
+  }
+  .card_c {
+    left: 0;
+    top: 250px;
+  }
+  .card_d {
+    right: 0;
+    top: 270px;
+  }
+}
+
+@media (max-width: 640px) {
+  .path {
+    display: none;
+  }
+  .layout {
+    min-height: auto;
+    display: grid;
+    gap: 16px;
+  }
+  .card {
+    position: relative;
+    width: auto;
+  }
+}

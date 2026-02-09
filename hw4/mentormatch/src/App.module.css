@@ -1,0 +1,13 @@
+.page {
+  min-height: 100vh;
+  background: #c7ccef;
+  color: #1a1b22;
+}
+
+.header,
+.main,
+.footer {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  padding: 0 24px;
+}

@@ -1,0 +1,45 @@
+#root {
+  margin: 0;
+  padding: 0;
+  max-width: none;
+}
+
+:root {
+  --color-bg: #c7ccef;
+  --color-surface: rgba(255, 255, 255, 0.35);
+  --color-text: #1a1b22;
+  --color-muted: #6b6f85;
+  --color-accent: #6f2dbd;
+
+  --radius-xl: 32px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family:
+    system-ui,
+    -apple-system,
+    Segoe UI,
+    Roboto,
+    Arial,
+    sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  padding: 0 24px;
+}
